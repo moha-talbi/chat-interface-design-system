@@ -1,0 +1,62 @@
+[
+  {
+    "id": "friendship-1",
+    "status": "accepted",
+    "requester": {
+      "id": "current-user",
+      "username": "current_user",
+      "email": "me@example.com",
+      "displayName": "Current User",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=current_user",
+      "onlineStatus": "online"
+    },
+    "addressee": {
+      "id": "user-1",
+      "username": "alice_wonder",
+      "email": "alice@example.com",
+      "displayName": "Alice Wonderland",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=alice_wonder",
+      "onlineStatus": "online"
+    }
+  },
+  {
+    "id": "friendship-2",
+    "status": "accepted",
+    "requester": {
+      "id": "user-2",
+      "username": "bob_builder",
+      "email": "bob@example.com",
+      "displayName": "Bob The Builder",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=bob_builder",
+      "onlineStatus": "online"
+    },
+    "addressee": {
+      "id": "current-user",
+      "username": "current_user",
+      "email": "me@example.com",
+      "displayName": "Current User",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=current_user",
+      "onlineStatus": "online"
+    }
+  },
+  {
+    "id": "friendship-3",
+    "status": "accepted",
+    "requester": {
+      "id": "current-user",
+      "username": "current_user",
+      "email": "me@example.com",
+      "displayName": "Current User",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=current_user",
+      "onlineStatus": "online"
+    },
+    "addressee": {
+      "id": "user-4",
+      "username": "diana_dev",
+      "email": "diana@example.com",
+      "displayName": "Diana Developer",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=diana_dev",
+      "onlineStatus": "online"
+    }
+  }
+]

@@ -1,0 +1,52 @@
+@theme {
+  /* App background colors */
+  --color-app-base: 2 4 4;
+
+  --color-bg-1: 26 58 50;
+  --color-bg-2: 13 26 24;
+  --color-bg-3: 10 18 30;
+  --color-bg-4: 5 13 26;
+
+  /* surfaces */
+  --color-surface: 0 0 0;
+  --color-surface-soft: 20 45 39;
+  --color-surface-card: 22 28 36 40;
+  --color-surface-header: 47 79 79;
+  --color-avatar-border: 255 255 255;
+
+  /* text warnnig */
+    --text-size: 10px;
+    --color-warning: 255 0 0;
+
+    /* colors */
+  --color-primary: 52 211 153;
+  
+  /* Text Colors */
+  --color-text-main: 255 255 255;
+  --color-text-muted: 148 163 184; /* Slate 400 */
+  --color-border: 255 255 255;    /* Base for transparent borders */
+
+  /* --- DIMENSIONS --- */
+  --width-card-desktop: 650px; /* <--- WIDER width */
+  --radius-card: 1rem;
+  --color-test : 255 0 0;
+
+  /* input bottom border */
+  --color-input-border: 255 255 255; /* Base for transparent borders */
+  --color-input-focus: 52 211 153; /* Primary color for focus state */
+
+  /* Typography - The key to "small" feel is tracking (letter-spacing) */
+  --font-sans: 'Inter', system-ui, sans-serif; /* Cleaner than Orbitron for inputs */
+
+  /* text */
+  --color-text: 255 255 255;
+
+  /* accent */
+  --color-accent: 0 255 170;
+
+  /* radius */
+  --radius-card: 1.25rem;
+
+  /* fonts */
+  /* --font-display: Orbitron, sans-serif; */
+}

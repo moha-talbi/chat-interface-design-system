@@ -1,0 +1,67 @@
+[
+  {
+    "id": "user-1",
+    "username": "alice_wonder",
+    "email": "alice@example.com",
+    "displayName": "Alice Wonderland",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=alice_wonder",
+    "onlineStatus": "online",
+    "bio": "Love exploring new places and meeting new people! 🌍",
+    "location": "San Francisco, CA",
+    "dateOfBirth": "1995-06-15",
+    "gender": "Female",
+    "relationshipStatus": "Single"
+  },
+  {
+    "id": "user-2",
+    "username": "bob_builder",
+    "email": "bob@example.com",
+    "displayName": "Bob The Builder",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=bob_builder",
+    "onlineStatus": "online",
+    "bio": "Software engineer by day, gamer by night 🎮",
+    "location": "New York, NY",
+    "dateOfBirth": "1992-03-22",
+    "gender": "Male",
+    "relationshipStatus": "In a relationship"
+  },
+  {
+    "id": "user-3",
+    "username": "charlie_chen",
+    "email": "charlie@example.com",
+    "displayName": "Charlie Chen",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=charlie_chen",
+    "onlineStatus": "offline",
+    "bio": "Artist and designer. Creating beautiful things ✨",
+    "location": "Los Angeles, CA",
+    "dateOfBirth": "1998-11-08",
+    "gender": "Non-binary",
+    "relationshipStatus": "Single"
+  },
+  {
+    "id": "user-4",
+    "username": "diana_dev",
+    "email": "diana@example.com",
+    "displayName": "Diana Developer",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=diana_dev",
+    "onlineStatus": "online",
+    "bio": "Full-stack developer | Coffee enthusiast ☕",
+    "location": "Seattle, WA",
+    "dateOfBirth": "1994-07-30",
+    "gender": "Female",
+    "relationshipStatus": "Married"
+  },
+  {
+    "id": "user-5",
+    "username": "evan_explorer",
+    "email": "evan@example.com",
+    "displayName": "Evan Explorer",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=evan_explorer",
+    "onlineStatus": "offline",
+    "bio": "Traveling the world one country at a time 🌎",
+    "location": "Austin, TX",
+    "dateOfBirth": "1990-12-05",
+    "gender": "Male",
+    "relationshipStatus": "Single"
+  }
+]

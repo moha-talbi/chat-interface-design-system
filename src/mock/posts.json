@@ -1,0 +1,62 @@
+[
+  {
+    "id": "post-1",
+    "content": "Just finished working on an amazing new feature! Can't wait to share it with everyone. 🚀",
+    "authorId": "user-1",
+    "author": {
+      "id": "user-1",
+      "username": "alice_wonder",
+      "displayName": "Alice Wonderland",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=alice_wonder"
+    },
+    "likesCount": 12,
+    "isLikedByMe": false,
+    "commentsCount": 3,
+    "createdAt": "2026-03-26T09:00:00.000Z"
+  },
+  {
+    "id": "post-2",
+    "content": "Beautiful sunset today! Nature is amazing 🌅",
+    "authorId": "user-2",
+    "author": {
+      "id": "user-2",
+      "username": "bob_builder",
+      "displayName": "Bob The Builder",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=bob_builder"
+    },
+    "likesCount": 24,
+    "isLikedByMe": true,
+    "commentsCount": 5,
+    "createdAt": "2026-03-26T07:30:00.000Z"
+  },
+  {
+    "id": "post-3",
+    "content": "New design project in the works! Stay tuned for updates ✨",
+    "authorId": "user-3",
+    "author": {
+      "id": "user-3",
+      "username": "charlie_chen",
+      "displayName": "Charlie Chen",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=charlie_chen"
+    },
+    "likesCount": 8,
+    "isLikedByMe": false,
+    "commentsCount": 2,
+    "createdAt": "2026-03-25T18:00:00.000Z"
+  },
+  {
+    "id": "post-4",
+    "content": "Coffee and code - the perfect combination ☕💻",
+    "authorId": "user-4",
+    "author": {
+      "id": "user-4",
+      "username": "diana_dev",
+      "displayName": "Diana Developer",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=diana_dev"
+    },
+    "likesCount": 15,
+    "isLikedByMe": true,
+    "commentsCount": 4,
+    "createdAt": "2026-03-25T14:20:00.000Z"
+  }
+]

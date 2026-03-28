@@ -1,0 +1,22 @@
+[
+  {
+    "id": "request-2",
+    "status": "pending",
+    "requester": {
+      "id": "current-user",
+      "username": "current_user",
+      "email": "me@example.com",
+      "displayName": "Current User",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=current_user",
+      "onlineStatus": "online"
+    },
+    "addressee": {
+      "id": "user-5",
+      "username": "evan_explorer",
+      "email": "evan@example.com",
+      "displayName": "Evan Explorer",
+      "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=evan_explorer",
+      "onlineStatus": "offline"
+    }
+  }
+]

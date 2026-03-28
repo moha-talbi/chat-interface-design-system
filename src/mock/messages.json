@@ -1,0 +1,72 @@
+[
+  {
+    "id": "msg-1",
+    "senderId": "user-1",
+    "receiverId": "current-user",
+    "content": "Hey! How are you doing?",
+    "createdAt": "2026-03-26T10:30:00.000Z"
+  },
+  {
+    "id": "msg-2",
+    "senderId": "current-user",
+    "receiverId": "user-1",
+    "content": "I'm great! Thanks for asking. How about you?",
+    "createdAt": "2026-03-26T10:31:00.000Z"
+  },
+  {
+    "id": "msg-3",
+    "senderId": "user-1",
+    "receiverId": "current-user",
+    "content": "Doing well! Just working on a new project. Want to grab coffee later?",
+    "createdAt": "2026-03-26T10:32:00.000Z"
+  },
+  {
+    "id": "msg-4",
+    "senderId": "current-user",
+    "receiverId": "user-1",
+    "content": "That sounds great! How about 3pm at the usual spot?",
+    "createdAt": "2026-03-26T10:33:00.000Z"
+  },
+  {
+    "id": "msg-5",
+    "senderId": "user-2",
+    "receiverId": "current-user",
+    "content": "Did you see the latest game release? 🎮",
+    "createdAt": "2026-03-26T09:15:00.000Z"
+  },
+  {
+    "id": "msg-6",
+    "senderId": "current-user",
+    "receiverId": "user-2",
+    "content": "Yes! It looks amazing. Have you tried it yet?",
+    "createdAt": "2026-03-26T09:20:00.000Z"
+  },
+  {
+    "id": "msg-7",
+    "senderId": "user-2",
+    "receiverId": "current-user",
+    "content": "Downloaded it last night. The graphics are insane!",
+    "createdAt": "2026-03-26T09:22:00.000Z"
+  },
+  {
+    "id": "msg-8",
+    "senderId": "user-4",
+    "receiverId": "current-user",
+    "content": "Hey, can you review my code when you get a chance?",
+    "createdAt": "2026-03-26T08:45:00.000Z"
+  },
+  {
+    "id": "msg-9",
+    "senderId": "current-user",
+    "receiverId": "user-4",
+    "content": "Sure! Send me the link.",
+    "createdAt": "2026-03-26T08:50:00.000Z"
+  },
+  {
+    "id": "msg-10",
+    "senderId": "user-4",
+    "receiverId": "current-user",
+    "content": "Thanks! Here it is: github.com/diana-dev/awesome-project",
+    "createdAt": "2026-03-26T08:52:00.000Z"
+  }
+]

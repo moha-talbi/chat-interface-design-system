@@ -1,0 +1,23 @@
+[
+  {
+    "id": "notif-1",
+    "type": "friend_request",
+    "message": "Charlie Chen sent you a friend request",
+    "isRead": false,
+    "createdAt": "2026-03-26T08:00:00.000Z"
+  },
+  {
+    "id": "notif-2",
+    "type": "message",
+    "message": "Alice Wonderland sent you a message",
+    "isRead": false,
+    "createdAt": "2026-03-26T10:30:00.000Z"
+  },
+  {
+    "id": "notif-3",
+    "type": "like",
+    "message": "Bob The Builder liked your post",
+    "isRead": true,
+    "createdAt": "2026-03-25T16:45:00.000Z"
+  }
+]
